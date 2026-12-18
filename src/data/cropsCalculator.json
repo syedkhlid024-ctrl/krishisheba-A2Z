@@ -1,0 +1,7 @@
+[
+  { "id": "boro", "name": "বোরো ধান", "basis": "land", "yieldUnit": "মণ" },
+  { "id": "veg", "name": "সবজি চাষ", "basis": "land", "yieldUnit": "কেজি" },
+  { "id": "cattle", "name": "গরু মোটাতাজাকরণ", "basis": "head", "yieldUnit": "টি" },
+  { "id": "fish", "name": "মাছ চাষ", "basis": "land", "yieldUnit": "কেজি" },
+  { "id": "custom", "name": "নিজের প্রকল্প", "basis": "land", "yieldUnit": "একক" }
+]
